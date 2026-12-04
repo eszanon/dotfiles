@@ -1,0 +1,3 @@
+git:
+  diffRenderers:
+    - command: delta --{{colorScheme}} --paging=never --width={{width}} {{if gt .width 160}}--side-by-side{{end}}

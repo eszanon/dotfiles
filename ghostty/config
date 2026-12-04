@@ -4,7 +4,7 @@
 # Font
 font-family = "JetBrainsMono Nerd Font"
 font-style = Regular
-font-size = 8
+font-size = 9
 background-opacity = 0.6
 # Window
 window-theme = ghostty
